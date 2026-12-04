@@ -1,0 +1,9 @@
+{
+  "name": "frontlines-neon-clash-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online room relay for FRONTLINES: NEON CLASH",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
